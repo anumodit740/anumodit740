@@ -5,14 +5,14 @@ Clean · Modern · Recruiter-friendly · GitHub-native
 
 <p align="center">
   <img
-    src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,30:0D2137,65:0A4070,100:00D4FF&height=200&section=header&text=Anumodit%20Shukla&fontSize=42&fontColor=FFFFFF&fontAlignY=38&desc=Data%20Analyst%20%7C%20Data%20Analytics%20Enthusiast%20%7C%20ML%20Practitioner&descAlignY=60&descSize=15&animation=fadeIn"
+    src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,30:0D2137,65:0A4070,100:00D4FF&height=200&section=header&text=Anumodit%20Shukla&fontSize=42&fontColor=FFFFFF&fontAlignY=38&des[...]"
     alt="Anumodit Shukla — Header"
   />
 </p>
 
 <p align="center">
   <img
-    src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=18&duration=3000&pause=700&color=00D4FF&center=true&vCenter=true&width=800&lines=Building+scalable+data+systems+%E2%80%A2+Solving+real-world+data+problems;SQL+%7C+Power+BI+%7C+Machine+Learning+%7C+Data+Analytics;Coffee+%E2%98%95+%2B+SQL+Editor+%2B+A+Tough+Problem+%3D+My+Happy+Place;Consistency+%3E+Motivation+%7C+Real+Projects+%3E+Tutorials"
+    src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=18&duration=3000&pause=700&color=00D4FF&center=true&vCenter=true&width=800&lines=Building+scalable+data+systems+%E2%80%A2+Solv[...]"
     alt="Typing animation"
   />
 </p>
@@ -39,7 +39,7 @@ Clean · Modern · Recruiter-friendly · GitHub-native
 
 ## 👋 About Me
 
-I'm **Anumodit Shukla**, a data-focused professional who loves architecting **scalable data systems**, writing **efficient SQL**, and building **ML models that actually explain something**. I think in tables, joins, and data flows — and I'm on a mission to become a top-tier data professional.
+I'm **Anumodit Shukla**, a data-focused professional who loves architecting **scalable data systems**, writing **efficient SQL**, and building **ML models that actually explain something**. I think in[...]
 
 - 🎓 **B.Tech — Biotechnology & Biochemical Engineering** · NIT Agartala
 - 🎯 Career Path: **Data Analyst → Data Engineer → Data Scientist**
@@ -144,7 +144,7 @@ I'm **Anumodit Shukla**, a data-focused professional who loves architecting **sc
     </td>
     <td width="50%" valign="top">
       <h3>🌍 Geopolitics Prediction — Country Stability ML</h3>
-      <p>End-to-end ML system classifying 189 countries into stability risk tiers using 24 engineered socioeconomic features. XGBoost achieved 81.6% accuracy with 0.804 macro F1. Live Streamlit dashboard included.</p>
+      <p>End-to-end ML system classifying 189 countries into stability risk tiers using 24 engineered socioeconomic features. XGBoost achieved 81.6% accuracy with 0.804 macro F1. Live Streamlit dashbo[...]</p>
       <p>
         <b>Stack:</b> Python · XGBoost · Scikit-learn · Streamlit · Feature Engineering
       </p>
@@ -184,7 +184,7 @@ I'm **Anumodit Shukla**, a data-focused professional who loves architecting **sc
 ## 📈 GitHub Analytics
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=anumodit740&show_icons=true&theme=transparent&hide_border=true&title_color=00D4FF&text_color=94A3B8&icon_color=F2C811&include_all_commits=true" alt="GitHub Stats" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=anumodit740&show_icons=true&theme=transparent&hide_border=true&title_color=00D4FF&text_color=94A3B8&icon_color=F2C811&inclu[...]" />
   <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=anumodit740&layout=compact&theme=transparent&hide_border=true&title_color=00D4FF&text_color=94A3B8" alt="Top Languages" />
 </p>
 
@@ -201,7 +201,7 @@ I'm **Anumodit Shukla**, a data-focused professional who loves architecting **sc
 ## 🧩 Coding Profiles
 
 <p align="center">
-  <a href="https://leetcode.com/u/anumodit740/">
+  <a href="https://leetcode.com/luciferV/">
     <img src="https://img.shields.io/badge/LeetCode-0D1117?style=for-the-badge&logo=leetcode&logoColor=F2C811" />
   </a>
   <a href="https://www.geeksforgeeks.org/user/anumoditsh740/">
@@ -235,9 +235,6 @@ I'm **Anumodit Shukla**, a data-focused professional who loves architecting **sc
 <p align="center">
   <a href="https://www.linkedin.com/in/anumodit-shukla-59aa18288">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-0A4070?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-  <a href="https://github.com/anumodit740">
-    <img src="https://img.shields.io/badge/GitHub-Follow-0D1117?style=for-the-badge&logo=github&logoColor=white" />
   </a>
   <a href="https://geopoliticsprediction-4n86qou6o6gfg2hcdtyt44.streamlit.app/">
     <img src="https://img.shields.io/badge/Live%20Demo-Streamlit-00D4FF?style=for-the-badge&logo=streamlit&logoColor=black" />
