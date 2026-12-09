@@ -39,11 +39,11 @@ Clean · Modern · Recruiter-friendly · GitHub-native
 
 ## 👋 About Me
 
-I'm **Anumodit Shukla**, a data-focused professional who loves architecting **scalable data systems**, writing **efficient SQL**, and building **ML models that actually explain something**. I think in[...]
+I'm **Anumodit Shukla**, a data-focused professional who loves architecting **scalable data systems**, writing **efficient SQL**, and working with large-scale distributed data.
 
 - 🎓 **B.Tech — NIT Agartala **
-- 🎯 Career Path: **Data Analyst → Data Engineer**
-- 🧠 Focus: SQL, Data Warehousing, Power BI, Machine Learning, Analytics
+- 🎯 Career Path: **Data Analytics → Data Engineer**
+- 🧠 Focus: Python, SQL, Apache Spark, PySpark, Hadoop, AWS & Data Warehousing.
 
 ---
 
